@@ -1,0 +1,1 @@
+1. Fixed handle leaking in WFEApp in GetProcessInfo and GetModuleInfo. (Thanks imzhanglibo).
